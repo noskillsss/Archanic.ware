@@ -1,0 +1,8 @@
+-- archanic.ware script
+
+local function main()
+    print("Hello from archanic.ware")
+    -- Add your code logic here
+end
+
+main()
